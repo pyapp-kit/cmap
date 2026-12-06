@@ -1303,7 +1303,10 @@ class ColorStops(Sequence[ColorStop]):
                 __o = ColorStops.parse(__o)  # type: ignore
             except Exception:
                 return NotImplemented
-        return np.allclose(self._stops, __o._stops)
+        # (`allclose` raises if the shapes can't be broadcast together)
+        return self._stops.shape == __o._stops.shape and bool(
+            np.allclose(self._stops, __o._stops)
+        )
 
     def to_lut(self, N: int = 256, gamma: float = 1.0) -> np.ndarray:
         """Create (N, 4) LUT of RGBA values from 0-1, interpolated between color stops.

@@ -202,6 +202,13 @@ def test_colormap_methods() -> None:
     assert list(cmap1.iter_colors(3)) == [Color("r"), Color("m"), Color("b")]
 
 
+def test_colormap_eq_different_number_of_colors() -> None:
+    cmap = Colormap(["red", "blue"])
+    assert cmap != Colormap(["red", "green", "blue"])
+    assert cmap.color_stops != ColorStops.parse(["red", "green", "blue"])
+    assert cmap != ["red", "green", "blue"]
+
+
 def test_colormap_apply() -> None:
     cmap1 = Colormap(["red", "magenta", "blue"])
     img = np.zeros((10, 10))
