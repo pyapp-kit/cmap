@@ -113,6 +113,12 @@ SPDX-FileCopyrightText = "2014 jringenberg"
 SPDX-License-Identifier = "MIT"
 
 [[annotations]]
+path = "src/cmap/data/matplotlib/_crameri8.py"
+precedence = "override"
+SPDX-FileCopyrightText = "2021 Fabio Crameri"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
 path = "src/cmap/data/matplotlib/_CMRmap.py"
 precedence = "override"
 SPDX-FileCopyrightText = "Carey Rappaport"

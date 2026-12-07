@@ -27,6 +27,10 @@
       "category": "sequential",
       "data": "cmap.data.crameri.batlowK:batlowK"
     },
+    "batlowO": {
+      "category": "cyclic",
+      "data": "cmap.data.crameri.batlowO:batlowO"
+    },
     "batlowW": {
       "category": "sequential",
       "data": "cmap.data.crameri.batlowW:batlowW"
@@ -66,6 +70,10 @@
     "davos": {
       "category": "sequential",
       "data": "cmap.data.crameri.davos:davos"
+    },
+    "delphi": {
+      "category": "diverging",
+      "data": "cmap.data.crameri.delphi:delphi"
     },
     "devon": {
       "category": "sequential",
@@ -117,7 +125,9 @@
     },
     "naviaW": {
       "category": "sequential",
-      "data": "cmap.data.crameri.naviaW:naviaW"
+      "data": "cmap.data.crameri.naviaW:naviaW",
+      "info": "Scientific Colour Maps 8.0.1; `naviaW` is not part of the 9.0.0 release.",
+      "source": "https://zenodo.org/records/8409685"
     },
     "nuuk": {
       "category": "sequential",
@@ -138,6 +148,10 @@
     "romaO": {
       "category": "cyclic",
       "data": "cmap.data.crameri.romaO:romaO"
+    },
+    "ston": {
+      "category": "diverging",
+      "data": "cmap.data.crameri.ston:ston"
     },
     "tofino": {
       "category": "diverging",
@@ -167,5 +181,5 @@
   "info": "",
   "license": "MIT",
   "namespace": "crameri",
-  "source": "https://zenodo.org/record/5501399"
+  "source": "https://zenodo.org/records/24343380"
 }
