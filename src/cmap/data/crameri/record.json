@@ -27,6 +27,10 @@
       "category": "sequential",
       "data": "cmap.data.crameri.batlowK:batlowK"
     },
+    "batlowO": {
+      "category": "cyclic",
+      "data": "cmap.data.crameri.batlowO:batlowO"
+    },
     "batlowW": {
       "category": "sequential",
       "data": "cmap.data.crameri.batlowW:batlowW"
@@ -66,6 +70,10 @@
     "davos": {
       "category": "sequential",
       "data": "cmap.data.crameri.davos:davos"
+    },
+    "delphi": {
+      "category": "diverging",
+      "data": "cmap.data.crameri.delphi:delphi"
     },
     "devon": {
       "category": "sequential",
@@ -139,6 +147,10 @@
       "category": "cyclic",
       "data": "cmap.data.crameri.romaO:romaO"
     },
+    "ston": {
+      "category": "diverging",
+      "data": "cmap.data.crameri.ston:ston"
+    },
     "tofino": {
       "category": "diverging",
       "data": "cmap.data.crameri.tofino:tofino"
@@ -167,5 +179,5 @@
   "info": "",
   "license": "MIT",
   "namespace": "crameri",
-  "source": "https://zenodo.org/record/5501399"
+  "source": "https://zenodo.org/records/24343380"
 }

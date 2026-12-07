@@ -36,10 +36,11 @@ def test_matplotlib_name_parity() -> None:
 
 
 def test_crameri_data_parity() -> None:
-    """Our crameri tables must stay bit-exact with Scientific Colour Maps 8.0.1.
+    """Our crameri tables must stay bit-exact with Scientific Colour Maps 9.0.0.
 
-    `cmcrameri` vendors the same deposit we cite (zenodo 8409685), so it makes a
-    convenient oracle. It doesn't ship `naviaW`, which is checked by name instead.
+    `cmcrameri` 2.x vendors the same deposit we cite (zenodo 24343380), so it makes
+    a convenient oracle. `naviaW` was dropped from SCM 9 (we keep the 8.0.1 table),
+    so it is skipped.
     """
     cm = pytest.importorskip("cmcrameri.cm")
 

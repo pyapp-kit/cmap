@@ -20,6 +20,15 @@
       "license": "MIT",
       "source": "https://github.com/wistia/heatmap-palette"
     },
+    "berlin": {
+      "authors": [
+        "Fabio Crameri"
+      ],
+      "category": "diverging",
+      "data": "cmap.data.matplotlib._crameri8:berlin",
+      "license": "MIT",
+      "source": "https://zenodo.org/records/8409685"
+    },
     "binary": {
       "category": "sequential",
       "data": "cmap.data.matplotlib:binary"
@@ -109,6 +118,15 @@
       ],
       "category": "cyclic",
       "data": "cmap.data.matplotlib:twilight_shifted"
+    },
+    "vanimo": {
+      "authors": [
+        "Fabio Crameri"
+      ],
+      "category": "diverging",
+      "data": "cmap.data.matplotlib._crameri8:vanimo",
+      "license": "MIT",
+      "source": "https://zenodo.org/records/8409685"
     },
     "viridis": {
       "alias": "bids:viridis"
