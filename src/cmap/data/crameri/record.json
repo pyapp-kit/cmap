@@ -125,7 +125,9 @@
     },
     "naviaW": {
       "category": "sequential",
-      "data": "cmap.data.crameri.naviaW:naviaW"
+      "data": "cmap.data.crameri.naviaW:naviaW",
+      "info": "Scientific Colour Maps 8.0.1; `naviaW` is not part of the 9.0.0 release.",
+      "source": "https://zenodo.org/records/8409685"
     },
     "nuuk": {
       "category": "sequential",

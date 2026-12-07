@@ -26,6 +26,7 @@
       ],
       "category": "diverging",
       "data": "cmap.data.matplotlib._crameri8:berlin",
+      "info": "Scientific Colour Maps 8.0.1 version of berlin, as shipped by matplotlib. See [crameri:berlin](/catalog/diverging/crameri:berlin/) for the current Scientific Colour Maps release.",
       "license": "MIT",
       "source": "https://zenodo.org/records/8409685"
     },
@@ -125,6 +126,7 @@
       ],
       "category": "diverging",
       "data": "cmap.data.matplotlib._crameri8:vanimo",
+      "info": "Scientific Colour Maps 8.0.1 version of vanimo, as shipped by matplotlib. See [crameri:vanimo](/catalog/diverging/crameri:vanimo/) for the current Scientific Colour Maps release.",
       "license": "MIT",
       "source": "https://zenodo.org/records/8409685"
     },
