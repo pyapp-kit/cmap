@@ -441,6 +441,38 @@ external visualization libraries.  To that end, `cmap.Colormap` provides
     Returns an instance of
     [`pyqtgraph.ColorMap`](https://pyqtgraph.readthedocs.io/en/latest/api_reference/colormap.html#pyqtgraph.ColorMap)
 
+### Using cmap with Plotnine
+
+[Plotnine](https://plotnine.org/) accepts lists of hex colors.  For a continuous
+variable such as engine displacement, sample a sequential colormap at evenly
+spaced positions.  [`scale_color_gradientn`](https://plotnine.org/reference/scale_color_gradientn.html)
+interpolates between the samples.
+
+```python
+import plotnine as p9
+from plotnine.data import mpg
+from cmap import Colormap
+
+base = p9.ggplot(mpg, p9.aes("cty", "hwy"))
+gradient = [c.hex for c in Colormap("crameri:batlow").iter_colors(256)]
+(
+    base
+    + p9.geom_point(p9.aes(color="displ"))
+    + p9.scale_color_gradientn(colors=gradient)
+).show()
+```
+
+For categories, give [`scale_color_manual`](https://plotnine.org/reference/scale_color_manual.html)
+one color per category.  Calling `iter_colors()` without an argument preserves
+all seven colors in `tol:bright`, one for each vehicle class in `mpg`.
+
+```python
+palette = [c.hex for c in Colormap("tol:bright").iter_colors()]
+(
+    base + p9.geom_point(p9.aes(color="class")) + p9.scale_color_manual(values=palette)
+).show()
+```
+
 ### Using cmap names as matplotlib strings
 
 `cmap` does not register its colormaps with matplotlib on import.  To use catalog
