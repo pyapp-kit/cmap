@@ -469,9 +469,7 @@ all seven colors in `tol:bright`, one for each vehicle class in `mpg`.
 ```python
 palette = [c.hex for c in Colormap("tol:bright").iter_colors()]
 (
-    base
-    + p9.geom_point(p9.aes(color="class"))
-    + p9.scale_color_manual(values=palette)
+    base + p9.geom_point(p9.aes(color="class")) + p9.scale_color_manual(values=palette)
 ).show()
 ```
 
