@@ -270,7 +270,7 @@ def _parse_rgb_string(rgb: str) -> RGBA8 | None:
         if val in (None, "none"):
             val = 0
         elif val.endswith("%"):
-            val = float(val[:-1]) / 100
+            val = min(1.0, max(0.0, float(val[:-1]) / 100))
             if n < 3:
                 val = round(val * 255)
         else:
@@ -303,7 +303,7 @@ def _parse_hsl_string(hsl: str) -> HSLA | None:
         if val in (None, "none"):
             val = 0
         elif val.endswith("%"):
-            val = float(val[:-1]) / 100
+            val = min(1.0, max(0.0, float(val[:-1]) / 100))
         else:
             val = float(val)
             # the hue is a circle expressed in degrees,
